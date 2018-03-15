@@ -1,10 +1,3 @@
----
-title: "Plot states from a DFA using ggplot"
-author: "EE Holmes"
-date: "March 15, 2018"
-output: html_document
----
-
 Requires MARSS 3.10.4+
 
 
